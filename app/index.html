@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarLog laden</title>
+<meta name="description" content="CarLog – Tank- &amp; Ladebuch für iPhone und Android. Öffnet automatisch den passenden Store.">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta property="og:title" content="CarLog – Tank- &amp; Ladebuch">
+<meta property="og:description" content="Tanken und Laden in einem Logbuch. Für iPhone und Android.">
+<meta property="og:image" content="https://btradegmbh.github.io/carlog-legal/store/icon-512.png">
+<script>
+  // Passenden Store öffnen: iPhone/iPad → App Store, Android → Google Play, sonst diese Seite.
+  // Keine Skripte von Dritten, kein Tracking. ?bleiben zeigt die Seite auch auf dem Handy.
+  (function () {
+    var ios = 'https://apps.apple.com/app/id6839161696';
+    var play = 'https://play.google.com/store/apps/details?id=ch.carlog.app';
+    var ua = navigator.userAgent || '';
+    var isIos = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
+    if (/[?&]bleiben/.test(location.search)) return;
+    if (isIos) location.replace(ios);
+    else if (isAndroid) location.replace(play);
+  })();
+</script>
+<style>
+  /* Systemschriften, keine Schriften oder Skripte von Dritten (kein Tracking) */
+  :root {
+    --bg: #F5F6F9; --surface: #FFFFFF; --fg: #15171C; --muted: #5A5F6B; --line: #DDE0E7; --accent: #0062CC;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0F1320; --surface: #171B29; --fg: #EEF0F5; --muted: #A3A8B5; --line: #2A3042; --accent: #64B5FF; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg); font-family: var(--font); line-height: 1.5; }
+  main { width: 100%; max-width: 30rem; padding: 2.5rem 16px; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+  h1 { font-size: 1.9rem; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+  .lead { margin: .4rem 0 0; color: var(--muted); }
+  .stores { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; width: 100%; }
+  .store { flex: 1 1 12rem; display: flex; flex-direction: column; align-items: center; padding: .8rem 1rem; border-radius: 14px; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; }
+  .store small { font-weight: 400; font-size: .78rem; opacity: .8; }
+  .store:hover, .store:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .qrbox { display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: 1.2rem; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+  .qr { width: 180px; height: 180px; background: #FFFFFF; border-radius: 10px; padding: 6px; }
+  .qrbox p { margin: 0; color: var(--muted); font-size: .9rem; }
+  footer { color: var(--muted); font-size: .82rem; }
+  footer a { color: var(--accent); }
+  @media (max-width: 40rem) { .qrbox { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="../store/icon-512.png" alt="" width="96" height="96">
+  <div>
+    <h1>CarLog</h1>
+    <p class="lead" data-en="Fuel &amp; charging log for petrol, diesel, hybrid and electric.">Tank- &amp; Ladebuch für Benzin, Diesel, Hybrid und Elektro.</p>
+  </div>
+  <div class="stores">
+    <a class="store" href="https://apps.apple.com/app/id6839161696"><small data-en="Download on the">Laden im</small>App Store</a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=ch.carlog.app"><small data-en="Get it on">Jetzt bei</small>Google Play</a>
+  </div>
+  <div class="qrbox">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="qr" role="img" aria-label="QR-Code"><path class="qrline" stroke="#15171c" d="M2 2.5h7m1 0h2m1 0h2m1 0h1m4 0h1m1 0h3m2 0h7m-33 1h1m5 0h1m3 0h2m5 0h1m2 0h2m1 0h1m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h1m4 0h2m3 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m3 0h3m4 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h2m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h5m3 0h1m1 0h5m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m4 0h1m2 0h2m3 0h1m1 0h2m-24 1h1m1 0h1m1 0h4m5 0h3m4 0h1m2 0h4m1 0h2m1 0h1m-32 1h1m2 0h1m4 0h7m4 0h2m2 0h4m3 0h2m-30 1h2m1 0h1m1 0h4m1 0h1m3 0h1m1 0h1m2 0h1m2 0h4m1 0h3m-32 1h2m4 0h2m1 0h1m5 0h1m1 0h1m2 0h2m3 0h1m1 0h2m1 0h1m-32 1h1m2 0h1m1 0h3m1 0h1m2 0h2m4 0h1m2 0h1m2 0h3m2 0h1m2 0h1m-33 1h1m3 0h1m2 0h2m6 0h2m2 0h4m2 0h2m1 0h1m1 0h3m-32 1h1m1 0h4m3 0h3m3 0h3m1 0h2m1 0h1m1 0h3m1 0h1m1 0h1m-31 1h1m1 0h2m3 0h2m2 0h1m2 0h3m1 0h1m1 0h2m1 0h1m1 0h2m3 0h1m-32 1h1m2 0h1m1 0h2m3 0h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h5m6 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m1 0h1m1 0h1m-31 1h1m1 0h1m1 0h3m3 0h1m4 0h3m1 0h2m2 0h1m1 0h1m3 0h3m-33 1h1m2 0h3m1 0h2m1 0h1m3 0h1m1 0h1m2 0h3m4 0h2m3 0h1m-32 1h5m1 0h1m1 0h1m5 0h3m1 0h2m1 0h1m1 0h3m5 0h1m-30 1h1m1 0h2m1 0h3m2 0h2m6 0h1m3 0h3m2 0h4m-33 1h4m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m2 0h1m2 0h6m1 0h1m-32 1h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m2 0h5m2 0h2m1 0h1m-32 1h1m1 0h2m1 0h4m1 0h4m2 0h6m1 0h6m2 0h1m-24 1h1m1 0h1m8 0h1m1 0h2m1 0h1m3 0h2m1 0h2m-33 1h7m1 0h5m1 0h2m6 0h1m1 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m3 0h1m2 0h1m-32 1h1m1 0h3m1 0h1m2 0h2m7 0h1m1 0h3m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h2m1 0h3m1 0h2m4 0h1m1 0h4m-32 1h1m1 0h3m1 0h1m4 0h1m1 0h2m5 0h6m2 0h2m2 0h1m-33 1h1m5 0h1m1 0h2m6 0h2m2 0h7m2 0h1m-30 1h7m5 0h1m4 0h1m1 0h1m1 0h1m2 0h1m3 0h2m1 0h1"/></svg>
+    <p data-en="Scan with your phone camera">Mit der Handykamera scannen</p>
+  </div>
+  <footer><a href="../" data-en="Privacy, support, imprint" data-href-en="../en/">Datenschutz, Support, Impressum</a> · B-Trade GmbH</footer>
+</main>
+<script>
+  // Englisch, wenn das Gerät nicht auf Deutsch eingestellt ist
+  if (!/^de/i.test(navigator.language || '')) {
+    document.documentElement.lang = 'en';
+    document.title = 'Get CarLog';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = el.getAttribute('data-en');
+      if (el.hasAttribute('data-href-en')) el.setAttribute('href', el.getAttribute('data-href-en'));
+    });
+  }
+</script>
+</body>
+</html>
